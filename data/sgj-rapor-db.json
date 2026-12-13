@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1797149685855,
-  "savedAtISO": "2026-12-13T08:14:53.666Z",
+  "updatedAt": 1797149943909,
+  "savedAtISO": "2026-12-13T08:19:12.717Z",
   "school": {
     "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
-    "namaSekolah": "PKBM SUNAN GUNUNG JATI KOTA CIREBON",
+    "namaSekolah": "PKBM Sunan Gunung Jati",
     "npsn": "P9945770",
     "noAhu": "No. AHU -0002350/AH.01.12 Tahun 2019",
     "skIjin": "421.9/4699/Disdik/2024",
@@ -14,12 +14,12 @@
     "provinsi": "Jawa Barat",
     "kodePos": "45144",
     "telepon": "-",
-    "website": "https://logopkbm.gt.tc",
-    "email": "pkbmsunangunungjaticirebon@gmail.com",
+    "website": "https://aipkbm.gt.tc",
+    "email": "pkbm.p9945770@gmail.com",
     "logoUrl": "https://logopkbm.gt.tc/pkbm.jpg",
     "kepalaNama": "GUNANJAYA, ST",
     "kepalaNip": "-",
-    "tempatTanggal": "Cirebon, 20 Desember 2025"
+    "tempatTanggal": "Cirebon, 20 Desember 2026"
   },
   "students": [
     {
