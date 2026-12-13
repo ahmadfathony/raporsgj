@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1797148608376,
-  "savedAtISO": "2026-12-13T07:56:52.384Z",
+  "updatedAt": 1797148612806,
+  "savedAtISO": "2026-12-13T07:56:56.007Z",
   "school": {
     "yayasan": "YAYASAN SUNAN GUNUNG JATI KOTA CIREBON",
     "namaSekolah": "PKBM SUNAN GUNUNG JATI KOTA CIREBON",
@@ -121,13 +121,13 @@
           "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
           "name": "Pemberdayaan",
           "nilai": 87,
-          "capaian": "Menunjukkan penguasaan capaian kompetensi pemberdayaan diri serta dimensi profil lulusan dengan baik."
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Pemberdayaan Fase B serta aktif dalam kegiatan belajar."
         },
         {
           "group": "Ko Kurikuler Muatan Pemberdayaan dan Keterampilan",
           "name": "Keterampilan",
           "nilai": 86,
-          "capaian": "Terampil mengaplikasikan karya keterampilan praktis sesuai minat dan kebutuhan sehari-hari."
+          "capaian": "Menunjukkan penguasaan yang baik terhadap kompetensi inti Keterampilan Fase B serta aktif dalam kegiatan belajar."
         },
         {
           "group": "Muatan Lokal",
